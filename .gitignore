@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+*.ipynb
+
+# Data
+*.csv
+*.xlsx
+*.parquet
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Models
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# WSL / Linux
+.history/
+*.tmp
+
+# OS generated
+.DS_Store
+Thumbs.db
